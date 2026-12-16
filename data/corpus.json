@@ -1,0 +1,37 @@
+[
+  {
+    "id": "andina-2022",
+    "titulo": "Andina Movilidad - Memoria anual 2022",
+    "contenido": "Andina Movilidad (empresa ficticia) vendió 12.400 vehículos eléctricos en 2022, con ingresos por 310 millones de USD. Plantilla: 1.150 personas."
+  },
+  {
+    "id": "andina-2023",
+    "titulo": "Andina Movilidad - Memoria anual 2023",
+    "contenido": "Andina Movilidad (empresa ficticia) vendió 17.980 vehículos eléctricos en 2023, con ingresos por 431 millones de USD. Inauguró su segunda planta en Córdoba."
+  },
+  {
+    "id": "andina-2024",
+    "titulo": "Andina Movilidad - Memoria anual 2024",
+    "contenido": "Andina Movilidad (empresa ficticia) vendió 24.273 vehículos eléctricos en 2024, con ingresos por 558 millones de USD. Inició exportaciones a Uruguay y Chile."
+  },
+  {
+    "id": "pampa-2022",
+    "titulo": "Pampa Electric - Reporte de resultados 2022",
+    "contenido": "Pampa Electric (empresa ficticia) vendió 20.100 vehículos eléctricos en 2022, con ingresos por 482 millones de USD."
+  },
+  {
+    "id": "pampa-2024",
+    "titulo": "Pampa Electric - Reporte de resultados 2024",
+    "contenido": "Pampa Electric (empresa ficticia) vendió 26.800 vehículos eléctricos en 2024, con ingresos por 601 millones de USD. Sufrió demoras en la provisión de baterías."
+  },
+  {
+    "id": "mercado-2024",
+    "titulo": "Informe sectorial de movilidad eléctrica 2024",
+    "contenido": "El mercado regional de vehículos eléctricos (datos ficticios) totalizó 148.000 unidades en 2024, contra 92.500 unidades en 2022. Los principales frenos son la infraestructura de carga y el financiamiento."
+  },
+  {
+    "id": "opiniones-andina",
+    "titulo": "Encuesta de satisfacción de clientes de Andina Movilidad",
+    "contenido": "Encuesta ficticia a 800 clientes de Andina Movilidad en 2024: 68% positivos, 21% neutros y 11% negativos. Lo mejor valorado es la autonomía; la queja más repetida es la demora del servicio técnico."
+  }
+]
